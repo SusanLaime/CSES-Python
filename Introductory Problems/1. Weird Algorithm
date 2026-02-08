@@ -1,0 +1,33 @@
+# Applied own template for fast I/O
+import sys
+
+# TC: O(k)
+# SC: O(1)
+
+def solve():
+    # --------------------------------
+    # INPUT 
+    data = sys.stdin.read().strip()
+    n = int(data)
+
+    # --------------------------------
+    # OUTPUT 1
+    # initial value
+    print(n, end=" ")
+
+    # --------------------------------
+    # LOGIC 
+    while n != 1:
+
+        if n % 2 == 0:
+            n = n // 2
+        else:
+            n = n * 3 + 1
+
+        # --------------------------------
+        # OUTPUT 2
+        # Print after each update
+        print(n, end=" ")
+
+if __name__ == "__main__":
+    solve()
